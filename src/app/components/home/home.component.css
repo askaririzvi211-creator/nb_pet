@@ -1,0 +1,493 @@
+
+
+/* base */
+.navbar {
+  width: 100%;
+  left: 0;
+  top: 0;
+  z-index: 1050;
+  transition: background-color 0.35s ease, padding 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* TOP state: transparent over hero */
+.navbar.navbar-transparent {
+  position: absolute;
+  background: transparent !important; /* override any previous rules */
+}
+
+/* SCROLLED state: solid + shadow */
+.navbar.navbar-solid {
+  position: fixed;
+  background: linear-gradient(to bottom right, var(--hero-primary),var(--hero-secondary)) !important;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* brand */
+.navbar .navbar-brand img {
+  height: 60px;
+  transition: height 0.3s ease;
+}
+.navbar.navbar-solid .navbar-brand img {
+  height: 45px;
+}
+.navbar .navbar-brand h1 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1;
+}
+
+/* brand colors across states */
+.navbar.navbar-transparent .navbar-brand h1 {
+  color: #ffffff;
+}
+.navbar.navbar-solid .navbar-brand h1 {
+  background: linear-gradient(to bottom right, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* links */
+.navbar .nav-link {
+  position: relative;
+  margin-right: 25px;
+  padding: 20px 0;
+  font-family: 'Jost', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  outline: none;
+  transition: color 0.25s ease;
+}
+
+/* link colors per state */
+.navbar.navbar-transparent .nav-link {
+  color: #ffffff !important;
+}
+.navbar.navbar-solid .nav-link {
+  color: var(--dark) !important;
+}
+
+/* little triangle hover (optional) */
+.navbar .nav-link::before {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 0;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 10px solid;
+  border-color: currentColor transparent transparent transparent;
+  opacity: 0;
+  transition: top .25s ease, opacity .25s ease;
+}
+.navbar .nav-link:hover::before,
+.navbar .nav-link.active::before {
+  top: 0;
+  opacity: 1;
+}
+
+/* toggler button */
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar-toggler .fa-bars {
+  font-size: 22px;
+}
+
+/* mobile adjustments */
+@media (max-width: 991.98px) {
+  /* keep navbar fixed on mobile for better UX */
+  .navbar.navbar-transparent {
+    position: fixed;
+    /* optional tint to improve contrast over images */
+    background: rgba(0, 0, 0, 0.2) !important;
+  }
+  .navbar .nav-link {
+    padding: 10px 0;
+    margin-right: 0;
+  }
+  .navbar .navbar-collapse {
+    margin-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+  }
+}
+
+/* (optional) if content hides under fixed navbar when scrolled */
+body.has-fixed-navbar {
+  padding-top: 88px;
+}
+/* Gradient rounded-pill buttons */
+.btn-primary-gradient,
+.btn-secondary-gradient,
+.btn-primary-gradient.rounded-pill,
+.btn-secondary-gradient.rounded-pill {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  border: none;
+  border-radius: 50px; /* makes them round */
+  padding: 10px 24px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000 !important; /* FIX: white font */
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+/* Hover effect */
+.btn-primary-gradient:hover,
+.btn-secondary-gradient:hover {
+  opacity: 0.9;
+  color: #fff !important; /* keep white text on hover */
+}
+
+
+
+
+
+/* Outer wrapper */
+.phone-carousel {
+  /* width: 50%; */
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  position: relative;
+}
+
+/* A container that holds both carousel and frame */
+.phone-frame {
+    
+  position: relative;
+  width: 250px;   /* ← set this to match your frame PNG width */
+  height: 490px;  /* ← set this to match your frame PNG height */
+}
+
+/* inner frame */
+#phoneCarousel {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 210px;   /* ← adjust to match actual screen area */
+height: 460px;  /* ← adjust to match actual screen area */
+  border-radius: 24px;   /* curved screen corners if frame has rounded edges */
+  overflow: hidden;
+  /* z-index: 1; */
+}
+
+#phoneCarousel .carousel-inner,
+#phoneCarousel .carousel-item,
+#phoneCarousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
+/* inner frame */
+#phoneCarousel1 {
+  position: absolute;
+  top: 54%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 210px;   /* ← adjust to match actual screen area */
+height: 460px;  /* ← adjust to match actual screen area */
+  border-radius: 24px;   /* curved screen corners if frame has rounded edges */
+  overflow: hidden;
+  z-index: 1;
+}
+
+#phoneCarousel1 .carousel-inner,
+#phoneCarousel1 .carousel-item,
+#phoneCarousel1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Frame PNG always on top */
+.frame-overlay {
+  position: absolute;
+  top: -30%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none; /* frame won’t block clicks */
+}
+
+.frame-overlay img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+/* Indicators container: force vertical on the right */
+.phone-indicators {
+  position: absolute;
+  left: auto !important;
+  right: -40px !important;     /* push them outside the phone frame */
+  bottom: auto !important;
+  transform: translateY(-50%);
+  display: flex !important;
+  flex-direction: column !important;  /* vertical stacking */
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 !important;
+  padding: 0 !important;
+  z-index: 4;
+}
+
+/* Reset Bootstrap dot styles */
+.phone-indicators [data-bs-target] {
+  all: unset;                 /* remove Bootstrap’s inline styles */
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  /* border: 2px solid #ff6363; */
+  /* background: transparent; */
+  cursor: pointer;
+  transition: transform .2s ease, background-color .2s ease, border-color .2s ease;
+}
+
+/* Active dot */
+/* .phone-indicators .active {
+  background-color: #6c63ff !important;
+  border-color: #6c63ff !important;
+  transform: scale(1.2);
+} */
+
+/* Inactive dots */
+/* .phone-indicators [data-bs-target]:not(.active) {
+  border-color: rgba(108, 99, 255, 0.6);
+  background: transparent !important;
+} */
+
+
+
+/* Force testimonial items into one row (carousel style) */
+#review .row {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: hidden; /* hides overflowing items */
+}
+
+/* Each testimonial column takes 1/3 of the row */
+#review .col-lg-4 {
+  flex: 0 0 33.333%;
+  max-width: 33.333%;
+  padding: 0 15px;
+}
+
+/* Testimonial item styling */
+#review .testimonial-item {
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.05);
+  border-radius: 15px;
+  transition: all 0.4s ease;
+}
+
+/* Testimonial card */
+.testimonial-card {
+  background: #fff;
+  border-radius: 15px;
+  transition: all 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  
+}
+
+
+/* Hover lift effect */
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Active card (middle one highlighted) */
+.testimonial-card.active-testimonial {
+  background: linear-gradient(to bottom right, var(--hero-primary),var(--hero-secondary));
+  color: #fff;
+}
+
+.testimonial-card.active-testimonial h5,
+
+.testimonial-card.active-testimonial p {
+  color: #fff !important;
+    background: linear-gradient(
+    145deg,
+    #fff8dc 0%,   /* very light gold highlight */
+    #fdf6dd 20%,  /* soft gold */
+    #f6e6b3 40%,  /* pale gold */
+    #e4c472 60%,  /* golden yellow */
+    #c89c3f 75%,  /* rich gold */
+    #ca9040 90%,  /* bronze-gold */
+    #986f32 100%  /* deep base tone */
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Stars */
+#review .fa-star.text-warning {
+  background: linear-gradient(90deg, #FFD700, #FFA500);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#review .fa-star.text-secondary {
+  color: #ccc !important;
+}
+
+
+
+/* Pricing row in one line */
+.pricing-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: nowrap; /* always one row */
+}
+
+/* Card design */
+.pricing-card {
+  background: linear-gradient(to bottom right, var(--hero-primary),var(--hero-secondary));
+  border-radius: 12px;
+  flex: 0 0 30%; /* 3 cards in row */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Hover effect */
+.pricing-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Base button style */
+.btn-toggle {
+  border-radius: 50%; /* fully pill */
+  padding: 0.5rem 1.5rem;
+  transition: all 0.3s ease;
+  background: #fff;
+  border: 1px solid #ddd;
+  
+}
+
+/* Active state */
+.btn-toggle.active {
+    background: linear-gradient(to bottom right, var(--primary), var(--secondary));
+  color: #fff;
+  border: none;
+
+}
+
+/* Hover state (only outline, no weird background) */
+.btn-toggle:hover {
+  background: #f8f9fa; /* subtle gray instead of ugly hover */
+}
+
+/* Keep active hover consistent */
+.btn-toggle.active:hover {
+    background: linear-gradient(to bottom right, var(--primary), var(--secondary));
+  color: #fff;
+}
+
+
+#contact{
+  width: 70%;
+}
+
+/* Force two fields in one line */
+.form-inline-two {
+  display: flex;
+  gap: 12px;         /* space between inputs */
+  flex-wrap: nowrap; /* never wrap to next line */
+}
+.form-inline-two .form-floating {
+  flex: 1 1 0;       /* equal widths */
+  min-width: 0;      /* prevents overflow pushing to new line */
+}
+.form-inline-two .form-control {
+  width: 100%;       /* full width inside each form-floating */
+}
+@media (max-width: 576px) {
+  .form-inline-two { flex-wrap: wrap; }
+}
+
+
+
+  #spinner {
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+    z-index: 9999; /* stays on top */
+  }
+  #spinner.hide {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .purple{
+      background: linear-gradient(to bottom right, var(--hero-primary),var(--hero-secondary));
+border: 1px solid rgba(216, 164, 41, 0.635);
+  
+}
+
+  .black{
+      background: rgb(10, 6, 14);
+border: 1px solid rgba(216, 164, 41, 0.635);
+  
+}
+
+.name-t{
+    font-size: 24px;
+    font-weight: 500;
+    margin: 0;
+    color: #000000;
+}
+
+.marquee {
+  width: 100%;
+  overflow: hidden;
+      background: linear-gradient(to right bottom , var(--hero-primary),var(--hero-secondary));
+  color: #e3bb65;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.marquee-inner {
+  display: flex;
+  width: max-content;
+  animation: marquee 15s linear infinite;
+}
+
+.marquee span {
+  margin-right: 50px; /* space between repeated texts */
+  white-space: nowrap;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.testimonial-card {
+  max-height: 600px;       /* adjust as needed */
+  overflow: hidden;
+  position: relative;
+  transition: max-height 0.5s ease;
+}
+

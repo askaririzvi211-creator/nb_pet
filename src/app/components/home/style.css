@@ -1,0 +1,23 @@
+/* Target only your custom indicators */
+.carousel-indicators.phone-indicators [data-bs-target] {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;   /* Make them circles */
+  background-color: #120c2d;  /* Your custom color */
+  /* border: 5px solid gold;          */
+  background: linear-gradient(#120c2d, black) padding-box, linear-gradient(45deg, var(--primary),#cdb25b) border-box; border:5px solid transparent; border-radius:50%;
+  opacity: 1;         /* Default inactive state */
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+/* Active indicator */
+.carousel-indicators.phone-indicators .active {
+  opacity: 1;
+
+}
+/* Active indicator */
+.carousel-indicators.phone-indicators :hover{
+box-shadow: 1px 1px 5px gold;
+  transform: scale(1.2); /* Slightly larger when active */
+}
+

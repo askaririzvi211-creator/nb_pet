@@ -1,0 +1,775 @@
+<head>
+  <meta charset="utf-8">
+  <title>FitApp - Mobile App HTML Template</title>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+
+  <!-- Favicon -->
+  <link href="img/favicon.ico" rel="icon">
+
+  <!-- Google Web Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500&family=Jost:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+
+
+
+  <!-- Icon Font Stylesheet -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Libraries Stylesheet -->
+  <link href="lib/animate/animate.min.css" rel="stylesheet">
+  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+
+  <!-- Customized Bootstrap Stylesheet -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="style.css" rel="stylesheet">
+
+</head>
+
+
+
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="51">
+  <div class="container-xxl  p-0">
+
+
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-xxl position-relative p-0" id="home">
+
+      <nav class="navbar navbar-expand-lg px-4 px-lg-5 py-3 py-lg-0" [class.navbar-transparent]="!scrolled"
+        [class.navbar-solid]="scrolled">
+        <a class="" href="#home">
+          <!-- <h1 class="m-0">FitApp</h1> -->
+          <!-- your logo in public/img -->
+          <img src="Logo.png" style="width: 70px; height: 70px; " alt="Logo" />
+
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+          aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="fa fa-bars"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <div class="navbar-nav mx-auto py-0">
+            <a class="nav-link active" href="#home">Home</a>
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#feature">Feature</a>
+            <a class="nav-link" href="#pricing">Pricing</a>
+            <a class="nav-link" href="#review">Review</a>
+            <a class="nav-link" href="#contact">Contact</a>
+          </div>
+
+          <a href="#" class="btn btn-primary-gradient rounded-pill py-2 px-4 ms-3 d-none d-lg-block">
+            Start Free Trial
+          </a>
+        </div>
+      </nav>
+
+
+      <div class=" bg-primary hero-header">
+
+        <div class="container px-lg-5">
+          <div class="row g-5" style="display: inline-flex; margin-top: -60px;">
+
+            <div class=" text-center text-lg-start" style=" width: 60%;  margin-top: -80px;">
+              <div class=" mb-2 animated slideInDown "
+                style="font-size: 40px; color: white; font-family: 'Jost', sans-serif;">
+                <strong class="gold-text ">NBZ</strong> BRINGS THE <strong class="purple-bg">FUTURE</strong> OF PET
+                WELLNESS — AND IT LIVES HERE.
+              </div>
+              <p class="text-white pb-3 animated slideInDown" style="font-size: 14px;">NBZ — In-Home Pet Wellness,
+                Simplified
+                NBZ is an all-in-one app that connects you with certified groomers, vet techs, trainers, and pet
+                essentials, delivered right to your door.
+                Book in seconds, and track your pet specialist live with GPS as they head to your home.
+                <br>
+                Designed for reactive and anxious pets, NBZ provides personalized care in the comfort of your space. We
+                work with trusted local professionals to deliver reliable, stress-free service — all through one
+                powerful app.
+                NBZ makes pet wellness easier, safer, and built around your life.
+              </p>
+              <a href=""
+                class="btn btn-primary-gradient py-sm-3 px-4 px-sm-5 rounded-pill me-3 animated slideInLeft">Join the
+                Waitlist</a>
+              <a href="" class="btn btn-secondary-gradient py-sm-3 px-4 px-sm-5 rounded-pill animated slideInRight">Book
+                an Appointment</a>
+            </div>
+
+
+
+            <div class="phone-carousel" style=" width: 40%;">
+              <div class="phone-frame">
+                <div style=" width: 200px;">
+                  <div id="phoneCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img src="/img/screenshot-1.png" class="d-block w-100" alt="">
+                      </div>
+                      <div class="carousel-item">
+                        <img src="/img/screenshot-2.png" class="d-block w-100" alt="">
+                      </div>
+                      <div class="carousel-item">
+                        <img src="/img/screenshot-3.png" class="d-block w-100" alt="">
+                      </div>
+                      <div class="carousel-item">
+                        <img src="/img/screenshot-4.png" class="d-block w-100" alt="">
+                      </div>
+                      <div class="carousel-item">
+                        <img src="/img/screenshot-5.png" class="d-block w-100" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Indicators INSIDE the carousel -->
+                <div class="carousel-indicators phone-indicators" style="top: 20%;">
+                  <button type="button" class="active" data-bs-target="#phoneCarousel" data-bs-slide-to="0"></button>
+                  <button type="button" data-bs-target="#phoneCarousel" data-bs-slide-to="1"></button>
+                  <button type="button" data-bs-target="#phoneCarousel" data-bs-slide-to="2"></button>
+                  <button type="button" data-bs-target="#phoneCarousel" data-bs-slide-to="3"></button>
+                  <button type="button" data-bs-target="#phoneCarousel" data-bs-slide-to="4"></button>
+
+                </div>
+
+                <!-- Frame overlay (notch, borders, etc) -->
+                <div class="frame-overlay">
+                  <img src="/img/screenshot-frame.png" alt="Phone Frame">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- <img src="/img/bg-bottom.png" style="width: 100%; border: 1px solid red; "> -->
+      
+<!-- 
+<div class="wave-container">
+  <svg viewBox="0 0 1440 320" class="wave">
+    <path fill="#120c2d" 
+          d="M0,160 C300,580 600,40 900,160 C1200,280 1500,40 1800,160 L1800,320 L0,320 Z">
+    </path>
+  </svg>
+</div>
+
+ -->
+
+
+      </div>
+    </div>
+    <!-- Navbar & Hero End -->
+
+
+    <!-- About Start -->
+    <div class="container-xxl py-5" id="about">
+      <div class="container py-5 px-lg-5">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s" style="   width: 55%;">
+            <h5 class="text-primary-gradient fw-medium">About App</h5>
+            <h1 class="mb-4 ">Our Mission</h1>
+            <p class="mb-4" style="color: white; font-size: 22px;">We’re redefining pet care—globally.</p>
+            <p class="mb-4" style="color: white;"> <strong class="gold-text" style="font-size: 24px;">NBZ</strong> is
+              the first all-in-one pet care app
+              combining grooming, vet tech,smart health
+              monitoring, real-time GPS tracking, and pet supply delivery—all in one sleek platform.</p>
+            <div class="row g-4 mb-4">
+              <div class="col-sm-6 wow fadeIn" data-wow-delay="0.5s">
+                <div class="d-flex">
+                  <i class="fa fa-cogs fa-2x text-primary-gradient flex-shrink-0 mt-1"></i>
+                  <div class="ms-3">
+
+                    <p class="text-primary-gradient mb-0">Built for pet owners, businesses, and investors.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 wow fadeIn" data-wow-delay="0.7s">
+                <div class="d-flex">
+                  <i class="fa fa-comments fa-2x text-secondary-gradient flex-shrink-0 mt-1"></i>
+                  <div class="ms-3">
+                    <h2 class="mb-0" data-toggle="counter-up">1234</h2>
+                    <p class="text-secondary-gradient mb-0">Clients Reviews</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a href="" class="btn btn-primary-gradient py-sm-3 px-4 px-sm-5 rounded-pill mt-3">Read More</a>
+          </div>
+          <div class="col-lg-6" style="   width: 45%;">
+            <img class="img-fluid wow fadeInUp" data-wow-delay="0.5s" src="img/about.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Features Start -->
+    <div class="container-xxl py-5" id="feature">
+      <div class="container py-5 px-lg-5">
+        <div class="text-center wow fadeInUp " data-wow-delay="0.1s">
+          <h1 class="">Features Snapshot</h1>
+          <h5 class="mb-5 fw-medium" style="color: white !important;">More Than an App — It’s a Movement.</h5>
+        </div>
+
+        <!-- Force 3 per row -->
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 ">
+
+          <div class="col ">
+            <div class="feature-item purple rounded p-4 h-100">
+              <div class="d-inline-flex align-items-center justify-content-center  rounded-circle mb-4"
+                style="width: 60px; height: 60px;">
+                <img src="img/f1.png" alt="">
+              </div>
+              <h5 class="mb-5" style="font-size: 20px;">Local Pet Supply Marketplace</h5>
+              <!-- <p class="m-0">Erat ipsum justo amet duo et elitr dolor...</p> -->
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="feature-item purple rounded p-4 h-100">
+              <div class="d-inline-flex align-items-center justify-content-center  rounded-circle mb-4"
+                style="width: 60px; height: 60px;">
+                <img src="img/f2.png" alt="">
+              </div>
+              <h5 class="mb-3">Live GPS ETA</h5>
+              <!-- <p class="m-0">Erat ipsum justo amet duo et elitr dolor...</p> -->
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="feature-item purple rounded p-4 h-100">
+              <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-4"
+                style="width: 60px; height: 60px;">
+                <img src="img/f3.png" alt="">
+              </div>
+              <h5 class="mb-3">Health Report Uploads</h5>
+              <!-- <p class="m-0">Erat ipsum justo amet duo et elitr dolor...</p> -->
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="feature-item purple rounded p-4 h-100">
+              <div class="d-inline-flex align-items-center justify-content-center  rounded-circle mb-4"
+                style="width: 60px; height: 60px;">
+                <img src="img/f5.png" alt="">
+              </div>
+              <h5 class="mb-3">NB-HALO Smart Collar</h5>
+              <!-- <p class="m-0">Erat ipsum justo amet duo et elitr dolor...</p> -->
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="feature-item purple rounded p-4 h-100">
+              <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-4"
+                style="width: 60px; height: 60px;">
+                <img src="img/f4.png" alt="">
+              </div>
+              <h5 class="mb-3">NBZ Watch</h5>
+              <!-- <p class="m-0">Erat ipsum justo amet duo et elitr dolor...</p> -->
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="feature-item purple rounded p-4 h-100">
+              <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-4"
+                style="width: 60px; height: 60px;">
+                <img src="img/f6.png" alt="">
+              </div>
+              <h5 class="mb-3">NB Vault Card</h5>
+              <p class="m-0">(Pet Wellness Card & Payment Rewards)</p>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+    <!-- Features End -->
+
+
+    <!-- Screenshot Start -->
+    <div class="container-xxl py-5">
+      <div class="container py-5 px-lg-5">
+        <div class="row g-5 align-items-center" style="display: inline-flex;">
+          <div class="col-lg-8 wow fadeInUp" data-wow-delay="0.1s" style=" width: 60%;">
+            <h5 class="text-primary-gradient fw-medium">Screenshot</h5>
+            <h1 class="mb-4">User Friendly interface And Very Easy To Use Fitness App</h1>
+            <p class="mb-4">Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore. Clita
+              erat ipsum et lorem et sit, sed stet no labore lorem sit clita duo justo eirmod magna dolore
+              erat amet</p>
+            <p><i class="fa fa-check text-primary-gradient me-3"></i>Diam dolor diam ipsum et tempor sit</p>
+            <p><i class="fa fa-check text-primary-gradient me-3"></i>Aliqu diam amet diam et eos labore</p>
+            <p class="mb-4"><i class="fa fa-check text-primary-gradient me-3"></i>Clita erat ipsum et lorem
+              et sit</p>
+            <a href="" class="btn btn-primary-gradient py-sm-3 px-4 px-sm-5 rounded-pill mt-3">Read More</a>
+          </div>
+
+          <div class="phone-carousel" style="width: 40%;">
+            <div class="phone-frame">
+              <div>
+                <div id="phoneCarousel1" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                  <div class="carousel-inner" style=" height: 100%">
+                    <div class="carousel-item active">
+                      <img src="/img/screenshot-1.png" class="d-block w-100" alt="">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="/img/screenshot-2.png" class="d-block w-100" alt="">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="/img/screenshot-3.png" class="d-block w-100" alt="">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="/img/screenshot-4.png" class="d-block w-100" alt="">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="/img/screenshot-5.png" class="d-block w-100" alt="">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Indicators INSIDE -->
+              <div class="carousel-indicators phone-indicators" style="top: 50%;">
+                <button type="button" class="active" data-bs-target="#phoneCarousel1" data-bs-slide-to="0"></button>
+                <button type="button" data-bs-target="#phoneCarousel1" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#phoneCarousel1" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#phoneCarousel1" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#phoneCarousel1" data-bs-slide-to="4"></button>
+              </div>
+
+              <!-- Frame overlay -->
+              <div class="frame-overlay">
+                <img src="/img/screenshot-frame.png" alt="Phone Frame" style="margin-top: 160px; width: 250px;">
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+    <!-- Screenshot End -->
+
+
+    <!-- Process Start -->
+    <div class="container-xxl py-5">
+      <div class="container py-5 px-lg-5">
+        <div class="text-center pb-4">
+          <h5 class="text-primary-gradient fw-medium">Join us at the forefront of </h5>
+          <h1>Pet Innovation</h1>
+          <p class="mb-5" style="color: white;">Whether you're a pet parent, business, or backer — NBZ is your <br>
+            gateway to the future of intelligent pet care.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+
+          <!-- Step 1 -->
+          <div class="col text-center">
+            <div class="position-relative black rounded pt-5 pb-4 px-4 h-100">
+              <div
+                class="d-inline-flex align-items-center justify-content-center bg-primary-gradient rounded-circle position-absolute top-0 start-50 translate-middle shadow"
+                style="width: 100px; height: 100px;">
+                <i class="fa  fa-paw fa-3x text-white"></i>
+
+              </div>
+              <h5 class="mt-4 mb-3">Pet Owners</h5>
+              <p class="mb-0" style="color: white;">Stay in the loop. Be first to access the NBZ App.</p>
+              <a href="" class="btn btn-primary-gradient py-sm-3 px-4 px-sm-5 rounded-pill mt-3">Join the Waitlist</a>
+
+            </div>
+
+          </div>
+
+          <!-- Step 2 -->
+          <div class="col text-center">
+            <div class="position-relative purple rounded pt-5 pb-4 px-4 h-100">
+              <div
+                class="d-inline-flex align-items-center justify-content-center bg-secondary-gradient rounded-circle position-absolute top-0 start-50 translate-middle shadow"
+                style="width: 100px; height: 100px;">
+                <i class="fa fa-solid fa-briefcase fa-3x text-white"></i>
+
+              </div>
+              <h5 class="mt-4 mb-3">Pet Brands / Partners</h5>
+              <p class="mb-0" style="color: white;">Want to sell on NBZ or become a partner?</p>
+              <a href="" class="btn btn-primary-gradient py-sm-3 px-4 px-sm-5 rounded-pill mt-3">Partener with Us</a>
+
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="col text-center">
+            <div class="position-relative black rounded pt-5 pb-4 px-4 h-100">
+              <div
+                class="d-inline-flex align-items-center justify-content-center bg-primary-gradient rounded-circle position-absolute top-0 start-50 translate-middle shadow"
+                style="width: 100px; height: 100px;">
+                <i class="fa fa-crown fa-3x text-white"></i>
+              </div>
+              <h5 class="mt-4 mb-3">Investors & Innovators</h5>
+              <p class="mb-0" style="color: white;">Ready to build the next-gen pet-tech empire?.</p>
+              <a href="" class="btn btn-primary-gradient py-sm-3 px-4 px-sm-5 rounded-pill mt-3">Request invester
+                Deck</a>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!-- Process End -->
+
+
+    <!-- Download Start -->
+    <div class="container-xxl py-5">
+      <div class="container py-5 px-lg-5">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6" style=" width: 50%;">
+            <img class="img-fluid wow fadeInUp" data-wow-delay="0.1s" src="img/about.png">
+          </div>
+          <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s" style=" width: 50%;">
+            <h5 class="text-primary-gradient fw-medium">Download</h5>
+            <h1 class="mb-4">Download The Latest Version Of Our App</h1>
+            <p class="mb-4">Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore. Clita
+              erat ipsum et lorem et sit, sed stet no labore lorem sit clita duo justo eirmod magna dolore
+              erat amet</p>
+            <div class="row g-4">
+              <div class="col-sm-6 wow fadeIn" data-wow-delay="0.5s">
+                <a href="" class="d-flex bg-primary-gradient rounded py-3 px-4"
+                  style=" width: 50%; display: inline-flex;">
+                  <i class="fab fa-apple fa-3x text-white flex-shrink-0"></i>
+                  <div class="ms-3">
+                    <p class="text-black mb-0">Available On</p>
+                    <p class="text-white mb-0" style="font-size: 24px; font-weight: 600;">App Store</p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-sm-6 wow fadeIn" data-wow-delay="0.7s">
+                <a href="" class="d-flex bg-secondary-gradient rounded py-3 px-4" style=" width: 50%;">
+                  <i class="fab fa-android fa-3x text-white flex-shrink-0"></i>
+                  <div class="ms-3">
+                    <p class="text-black mb-0">Available On</p>
+                    <p class="text-white mb-0" style="font-size: 24px; font-weight: 600;">Play Store</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Download End -->
+
+    <!-- Pricing Start -->
+
+    <div class="container-xxl py-5" id="pricing">
+
+
+      <div class="container-xxl py-5 px-lg-5">
+
+        <div class="text-center">
+          <h5 class="text-primary-gradient fw-medium">Our Mobile Grooming Packages.</h5>
+          <h1 class="mb-4">All Packages</h1>
+
+          <!-- Toggle Buttons -->
+          <div class="btn-group mb-5">
+            <button class="btn btn-toggle" [class.active]="billingCycle === 'monthly'"
+              (click)="billingCycle = 'monthly'" style="border: 1px solid  #af7d1a">Monthly</button>
+            <button class="btn btn-toggle" [class.active]="billingCycle === 'yearly'" (click)="billingCycle = 'yearly'"
+              style="border: 1px solid  #af7d1a">Yearly</button>
+          </div>
+
+
+        </div>
+
+        <div class="marquee ">
+          <div class="marquee-inner">
+            <span>3+ Pets will receive 20-30% off each package! </span>
+            <span>3+ Pets will receive 20-30% off each package! </span>
+            <span>3+ Pets will receive 20-30% off each package! </span>
+            <span>3+ Pets will receive 20-30% off each package! </span>
+            <span>3+ Pets will receive 20-30% off each package! </span>
+            <span>3+ Pets will receive 20-30% off each package! </span>
+            <span>3+ Pets will receive 20-30% off each package! </span>
+            <span>3+ Pets will receive 20-30% off each package! </span>
+          </div>
+        </div>
+        <br>
+        <div class="pricing-row">
+          <!-- Starter Plan -->
+          <div class="pricing-card">
+            <div class="border-bottom p-4 mb-4">
+              <h4 class="text-primary-gradient mb-1">Gold Package</h4>
+              <span>Powerful & Awesome Features</span>
+            </div>
+            <div class="p-4 pt-0">
+              <h1 class="mb-3">
+                <small class="align-top" style="font-size: 22px;">$</small>
+                {{ billingCycle === 'monthly' ? '50' : '---' }}
+                <small class="align-bottom" style="font-size: 16px;">/ {{ billingCycle }}</small>
+              </h1>
+              <div class="d-flex justify-content-between mb-3"><span>Nail Trimming/Grinding</span><i
+                  class="fa fa-check text-primary-gradient"></i></div>
+              <div class="d-flex justify-content-between mb-3"><span>Teeth Brushing</span><i
+                  class="fa fa-check text-primary-gradient"></i></div>
+              <div class="d-flex justify-content-between mb-3"><span>Ear Cleaning</span><i
+                  class="fa fa-check text-primary-gradient"></i></div>
+              <div class="d-flex justify-content-between mb-2"><span></span><br>
+              </div>
+              <a href="#" class="btn btn-primary-gradient rounded-pill py-2 px-4 mt-4">Get Started</a>
+            </div>
+          </div>
+
+          <!-- Advance Plan -->
+          <div class="pricing-card">
+            <div class="border-bottom p-4 mb-4">
+              <h4 class="text-primary-gradient mb-1">Platinum
+                Package</h4>
+              <span>Powerful & Awesome Features</span>
+            </div>
+            <div class="p-4 pt-0">
+              <h1 class="mb-3">
+                <small class="align-top" style="font-size: 22px;">$</small>
+                {{ billingCycle === 'monthly' ? '75' : '---' }}
+                <small class="align-bottom" style="font-size: 16px;">/ {{ billingCycle }}</small>
+              </h1>
+              <div class="d-flex justify-content-between mb-3"><span>Everything in the Gold Package</span><i
+                  class="fa fa-check text-primary-gradient"></i></div>
+              <div class="d-flex justify-content-between mb-3"><span>Paw Balm Treatment
+                </span><i class="fa fa-check text-primary-gradient"></i></div>
+              <div class="d-flex justify-content-between mb-3"><span>De-shedding Service
+                </span><i class="fa fa-check text-primary-gradient"></i></div>
+              <div class="d-flex justify-content-between mb-2"><span>Cross-browser Support</span><i
+                  class="fa fa-check text-primary-gradient"></i></div>
+              <a href="#" class="btn btn-secondary-gradient rounded-pill py-2 px-4 mt-4">Paw Pad Trimming
+              </a>
+            </div>
+          </div>
+
+          <!-- Premium Plan -->
+          <div class="pricing-card">
+            <div class="border-bottom p-4 mb-4">
+              <h4 class="text-primary-gradient mb-1">Diamond
+                Package
+              </h4>
+              <span>Powerful & Awesome Features</span>
+            </div>
+            <div class="p-4 pt-0">
+              <h1 class="mb-3">
+                <small class="align-top" style="font-size: 22px;">$</small>
+                {{ billingCycle === 'monthly' ? '105' : '---' }}
+                <small class="align-bottom" style="font-size: 16px;">/ {{ billingCycle }}</small>
+              </h1>
+              <div class="d-flex justify-content-between mb-3"><span>Everything in the Platinum Package
+                </span><i class="fa fa-check text-primary-gradient"></i></div>
+              <div class="d-flex justify-content-between mb-3"><span>Face+Feet+Sanitary Trim
+                </span><i class="fa fa-check text-primary-gradient"></i></div>
+              <div class="d-flex justify-content-between mb-3"><span>Anal Gland Expression
+                </span><i class="fa fa-check text-primary-gradient"></i></div>
+              <div class="d-flex justify-content-between mb-2"><span>Cross-browser Support</span><i
+                  class="fa fa-check text-primary-gradient"></i></div>
+              <a href="#" class="btn btn-primary-gradient rounded-pill py-2 px-4 mt-4">Bath & Brush
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- Pricing End -->
+
+
+
+    <!-- Testimonial Start -->
+    <div class="container-xxl py-5" id="review">
+      <div class="container py-5 px-lg-5">
+        <div class="text-center">
+          <h5 class="text-primary-gradient fw-medium">Testimonial</h5>
+          <h1 class="mb-5">What Say Our Clients!</h1>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-4 col-md-6" style="height: 400px;" *ngFor="let t of visibleTestimonials; let i = index">
+            <div class="testimonial-card rounded p-4 h-100" [ngClass]="{ 'active-testimonial': i === 1 }">
+
+              <!-- Top: Image + Name + Stars -->
+              <div class="d-flex align-items-center mb-3">
+                <img [src]="t.image" class="rounded-circle me-3"
+                  style="width: 70px; height: 70px; object-fit: cover;" />
+                <div class="text-start">
+                  <p class="mb-0 name-t">{{ t.name }}</p>
+                  <!-- <small class="text-muted d-block">{{ t.profession }}</small> -->
+                  <div>
+                    <small *ngFor="let star of [].constructor(5); let j = index" class="fa"
+                      [ngClass]="j < t.rating ? 'fa-star text-warning' : 'fa-star text-secondary'">
+                    </small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Feedback -->
+              <p class="mb-0 text-muted" style="font-size: 14px;">{{ t.feedback }}</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="d-flex justify-content-center mt-4">
+          <button class="btn btn-secondary-gradient rounded-circle mx-2" (click)="prev()" style="
+  width: 60px; height: 60px; color: white; font-size: 30px;">‹</button>
+          <button class="btn btn-secondary-gradient rounded-circle mx-2" (click)="next()" style="
+  width: 60px; height: 60px; color: white; font-size: 30px; border: 1px solid rgb(240, 211, 143);">›</button>
+        </div>
+      </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-primary text-light footer wow fadeIn" data-wow-delay="0.1s">
+      <div class="container py-5 px-lg-5">
+        <div class="row g-5 footer-row">
+          <!-- <div class="col footer-col">
+            <h4 class="text-white mb-4">Address</h4>
+            <p><i class="fa fa-map-marker-alt me-3"></i>123 Street, New York, USA</p>
+            <p><i class="fa fa-phone-alt me-3"></i>+012 345 67890</p>
+            <p><i class="fa fa-envelope me-3"></i>infoexample.com</p>
+          </div>
+
+          <div class="col footer-col">
+            <h4 class="text-white mb-4">Quick Link</h4>
+            <a class="btn btn-link" href="">About Us</a>
+            <a class="btn btn-link" href="">Contact Us</a>
+            <a class="btn btn-link" href="">Privacy Policy</a>
+            <a class="btn btn-link" href="">Terms & Condition</a>
+            <a class="btn btn-link" href="">Career</a>
+          </div>
+
+          <div class="col footer-col">
+            <h4 class="text-white mb-4">Popular Link</h4>
+            <a class="btn btn-link" href="">About Us</a>
+            <a class="btn btn-link" href="">Contact Us</a>
+            <a class="btn btn-link" href="">Privacy Policy</a>
+            <a class="btn btn-link" href="">Terms & Condition</a>
+            <a class="btn btn-link" href="">Career</a>
+          </div> -->
+
+
+          <!-- Contact Start -->
+          <div class="container-xxl py-5" id="contact">
+            <div class="container  px-lg-5">
+              <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                <h5 class="text-primary-gradient fw-medium">Contact Us</h5>
+                <h1 class="mb-5">Get In Touch!</h1>
+              </div>
+              <div class="row justify-content-center">
+                <div class="col-lg-9">
+                  <div class="wow fadeInUp" data-wow-delay="0.3s">
+                    <p class="text-center mb-4">The contact form is currently inactive. Get a functional and
+                      working contact form with Ajax & PHP in a few minutes. Just copy and paste the files,
+                      add a little code and you're done. <a href="https://htmlcodex.com/contact-form">Download
+                        Now</a>.</p>
+                    <form>
+                      <!-- Name & Email always in one line -->
+                      <div class="form-inline-two">
+                        <div class="form-floating">
+                          <input type="text" class="form-control" id="name" placeholder="Your Name">
+                          <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-floating">
+                          <input type="email" class="form-control" id="email" placeholder="Your Email">
+                          <label for="email">Your Email</label>
+                        </div>
+                      </div>
+
+                      <!-- Subject -->
+                      <div class="form-floating mt-3">
+                        <input type="text" class="form-control" id="subject" placeholder="Subject">
+                        <label for="subject">Subject</label>
+                      </div>
+
+                      <!-- Message -->
+                      <div class="form-floating mt-3">
+                        <textarea class="form-control" id="message" placeholder="Message"
+                          style="height:150px"></textarea>
+                        <label for="message">Message</label>
+                      </div>
+
+                      <!-- Button -->
+                      <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-primary-gradient rounded-pill py-3 px-5">
+                          Send Message
+                        </button>
+                      </div>
+                    </form>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Contact End -->
+
+          <!-- <div class="col footer-col">
+            <h4 class="text-white mb-4">Newsletter</h4>
+            <p>Lorem ipsum dolor sit amet elit. Phasellus nec pretium mi.</p>
+            <div class="position-relative w-100 mt-3">
+              <input class="form-control border-0 rounded-pill w-100 ps-4 pe-5" type="text" placeholder="Your Email"
+                style="height: 48px;">
+              <button type="button" class="btn shadow-none position-absolute top-0 end-0 mt-1 me-2">
+                <i class="fa fa-paper-plane text-primary-gradient fs-4"></i>
+              </button>
+            </div>
+          </div> -->
+        </div>
+      </div>
+
+      <!-- Footer bottom -->
+      <div class="container px-lg-5">
+        <div class="copyright">
+          <div class="row">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+              &copy; <a class="border-bottom" href="#">Your Site Name</a>, All Right Reserved.
+              Designed By <a class="border-bottom" href="">AD</a>
+              <br>
+              Distributed By <a class="border-bottom" href="https://themewagon.com" target="_blank">ThemeWagon</a>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+              <div class="footer-menu">
+                <a href="">Home</a>
+                <a href="">Cookies</a>
+                <a href="">Help</a>
+                <a href="">FQAs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer End -->
+
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg  back-to-top pt-2"><i class="bi bi-arrow-up text-white"></i></a>
+  </div>
+
+  <!-- JavaScript Libraries -->
+  <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="lib/wow/wow.min.js"></script>
+  <script src="lib/easing/easing.min.js"></script>
+  <script src="lib/waypoints/waypoints.min.js"></script>
+  <script src="lib/counterup/counterup.min.js"></script>
+  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+  <!-- Template Javascript -->
+  <script src="js/main.js"></script>
+</body>
